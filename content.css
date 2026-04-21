@@ -1,0 +1,107 @@
+/* ══════════════════════════════════════════
+   GLOBAL
+   ══════════════════════════════════════════ */
+
+tp-yt-app-drawer,
+#guide-button,
+ytd-mini-guide-renderer {
+  display: none !important;
+}
+
+/* Shorts everywhere */
+ytd-reel-shelf-renderer,
+ytd-shorts-lockup-view-model,
+ytm-shorts-lockup-view-model,
+ytd-rich-item-renderer:has(ytd-shorts-lockup-view-model),
+ytd-rich-item-renderer:has(ytm-shorts-lockup-view-model) {
+  display: none !important;
+}
+
+/* ══════════════════════════════════════════
+   WATCH PAGE
+   ══════════════════════════════════════════ */
+
+html.yso-watch #secondary,
+html.yso-watch ytd-watch-next-secondary-results-renderer,
+html.yso-watch ytd-comments,
+html.yso-watch #comments {
+  display: none !important;
+}
+
+/* ══════════════════════════════════════════
+   HOME PAGE
+   ══════════════════════════════════════════ */
+
+html.yso-home,
+html.yso-home body,
+html.yso-home ytd-app {
+  background: #f0f0f0 !important;
+}
+
+@media (prefers-color-scheme: dark) {
+  html.yso-home,
+  html.yso-home body,
+  html.yso-home ytd-app {
+    background: #0a0a0a !important;
+  }
+}
+
+html.yso-home ytd-app > #content {
+  padding-top: 0 !important;
+}
+
+/* Hide feed */
+html.yso-home ytd-browse,
+html.yso-home #chips-wrapper,
+html.yso-home ytd-feed-filter-chip-bar-renderer {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+/* Center masthead */
+html.yso-home #masthead-container {
+  position: fixed !important;
+  top: 50% !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: auto !important;
+  transform: translateY(-50%) !important;
+  box-shadow: none !important;
+  border: none !important;
+  z-index: 9999 !important;
+  height: auto !important;
+}
+
+html.yso-home #masthead {
+  box-shadow: none !important;
+}
+
+html.yso-home ytd-masthead #start,
+html.yso-home ytd-masthead #end {
+  display: none !important;
+}
+
+html.yso-home ytd-masthead #container {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 16px !important;
+  height: auto !important;
+  min-height: 0 !important;
+}
+
+html.yso-home ytd-masthead #center {
+  width: 100% !important;
+  max-width: 640px !important;
+  flex: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: flex !important;
+  justify-content: center !important;
+}
+
+html.yso-home ytd-searchbox,
+html.yso-home yt-searchbox {
+  width: 100% !important;
+}
